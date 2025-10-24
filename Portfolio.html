@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anzum Prity - Portfolio CV</title>
+
+  <style>
+    /* ====== GLOBAL RESET ====== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* ====== BODY ====== */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* ====== GRID CONTAINER ====== */
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      max-width: 1100px;
+      margin: 40px auto;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    /* ====== SIDEBAR ====== */
+    .sidebar {
+      background: #007acc;
+      color: #fff;
+      padding: 30px 20px;
+    }
+
+    .profile-pic {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      display: block;
+      margin: 0 auto 20px;
+    }
+
+    .sidebar h1 {
+      text-align: center;
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    .sidebar p {
+      font-size: 15px;
+      margin: 5px 0;
+    }
+
+    .sidebar h3 {
+      margin-top: 25px;
+      border-bottom: 1px solid rgba(255,255,255,0.4);
+      padding-bottom: 5px;
+    }
+
+    .sidebar ul {
+      list-style-type: circle;
+      padding-left: 20px;
+      margin-top: 10px;
+    }
+
+    .sidebar li {
+      margin-bottom: 5px;
+    }
+
+    /* ====== MAIN CONTENT ====== */
+    .main-content {
+      padding: 30px;
+    }
+
+    .main-content h2 {
+      color: #007acc;
+      border-bottom: 2px solid #007acc;
+      padding-bottom: 5px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    /* ====== GRID SECTIONS ====== */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .card {
+      background: #f9fafc;
+      border-left: 4px solid #007acc;
+      padding: 15px;
+      border-radius: 6px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card h3 {
+      color: #007acc;
+      margin-bottom: 8px;
+    }
+
+    /* Hover effect for portfolio cards */
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      text-align: center;
+      font-size: 14px;
+      color: #777;
+      padding-top: 15px;
+      border-top: 1px solid #eee;
+    }
+
+    /* ====== RESPONSIVE DESIGN ====== */
+    @media (max-width: 768px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+
+      .sidebar {
+        text-align: center;
+      }
+
+      .sidebar ul {
+        display: inline-block;
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <img src="CVphoto.jpg" alt="Anzum Prity" class="profile-pic">
+      <h1>Anzum Prity</h1>
+      <p><b>Email:</b> anzumprity56@gmail.com</p>
+      <p><b>Phone:</b> +8801705-384756</p>
+      <p><b>Location:</b> Cumilla, Bangladesh</p>
+
+      <h3>Skills</h3>
+      <ul>
+        <li>HTML5 & CSS3</li>
+        <li>JavaScript (Basic)</li>
+        <li>Responsive Design</li>
+        <li>C,C++</li>
+        <li>Python</li>
+      </ul>
+
+      <h3>Hobbies</h3>
+      <ul>
+        <li>Art & Design</li>
+        <li>Photography</li>
+        <li>Traveling</li>
+        <li>Reading</li>
+      </ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+      <section>
+        <h2>Profile</h2>
+        <p>
+          A creative and passionate individual with a love for design, technology, and storytelling.  
+          I believe that simplicity and elegance can turn ideas into meaningful experiences.  
+          My goal is to blend creativity with logic — crafting digital spaces that inspire and connect people.
+        </p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <ul>
+          <li><b>Bachelor of Science in Computer Science</b> – Bangladesh Army International University of Science and Technology,Cumilla(2019 - present)</li>
+          <li><b>High School Certificate</b> – Ispahani Public School and College,Cumilla </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Work Experience</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Intern — Web Solutions (2024)</h3>
+            <p>Assisted in building responsive web pages and helped design user-friendly layouts using HTML, CSS, and JavaScript.</p>
+          </div>
+          <div class="card">
+            <h3>Freelance Web Designer</h3>
+            <p>Created personal websites and portfolio designs for clients focusing on aesthetics, usability, and accessibility.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Online Tax Portal</h3>
+            <p>A web-based platform that simplifies tax filing for users, allowing them to calculate, upload, and manage tax documents digitally.</p>
+          </div>
+          <div class="card">
+            <h3>Study Hub</h3>
+            <p>An educational web app designed to help students share resources, collaborate, and access study materials easily.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>References</h2>
+        <p>Available upon request.</p>
+      </section>
+
+      <footer>
+        <p>© 2025 Anzum Prity | Designed with ❤️ using HTML, CSS Grid & Flexbox</p>
+      </footer>
+
+    </main>
+  </div>
+</body>
+</html>
